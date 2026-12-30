@@ -1,0 +1,14 @@
+# Environment secrets
+.env
+.env.local
+.env.*.local
+
+# Root-level Node/Composer dependencies only (never ignore assets/vendor or portal vendor/)
+/node_modules/
+/composer-vendor/
+
+# Logs and OS artifacts
+*.log
+.DS_Store
+Thumbs.db
+desktop.ini
